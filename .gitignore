@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+k8s/
+.venv/
+audio/
+test_api.py
